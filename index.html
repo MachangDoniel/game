@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Games — MachangDoniel</title>
-<meta name="description" content="Browser games: VOLT vs TITAN and NOVA: Multiverse Convergence.">
+<meta name="description" content="Browser games: VOLT vs TITAN, NOVA: Multiverse Convergence and ChessForge.">
 <link rel="icon" href="nova/icon-192.png">
 <style>
   :root{
     --bg:#05060d; --panel:#0c0f1d; --line:#1d2340;
     --text:#e8ecff; --muted:#8e97bd;
-    --volt:#5ad6ff; --nova:#ffb039;
+    --volt:#5ad6ff; --nova:#ffb039; --chess:#a66bff;
   }
   *{box-sizing:border-box}
   html,body{margin:0;min-height:100%}
@@ -48,6 +48,7 @@
   }
   .card[data-game="volt"]{--accent:var(--volt)}
   .card[data-game="nova"]{--accent:var(--nova)}
+  .card[data-game="chess"]{--accent:var(--chess)}
   .card h2{margin:0;font-size:24px;letter-spacing:-.01em}
   .tag{
     align-self:flex-start;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
@@ -67,7 +68,7 @@
   <header>
     <p class="kicker">MachangDoniel</p>
     <h1>Browser Games</h1>
-    <p>Two 3D superhero brawlers built with Three.js. No install — they run straight in the browser, on desktop and on phones.</p>
+    <p>Two 3D superhero brawlers built with Three.js, and a chess-variant playground. No install — they run straight in the browser, on desktop and on phones.</p>
   </header>
 
   <div class="grid">
@@ -82,6 +83,13 @@
       <span class="tag">Campaign</span>
       <h2>NOVA: Multiverse Convergence</h2>
       <p>Richard Rider inherits the Nova helmet and fights his way across realms to stop the multiverse from tearing apart. Three acts, a boss in every realm.</p>
+      <span class="play">Play</span>
+    </a>
+
+    <a class="card" data-game="chess" href="https://machangdoniel.github.io/ChessForge/">
+      <span class="tag">Strategy</span>
+      <h2>ChessForge</h2>
+      <p>Chess, reforged with hybrid pieces: the Amazon, Archbishop and Chancellor. Play six AI opponents or a friend on one device, level up and collect achievements.</p>
       <span class="play">Play</span>
     </a>
   </div>
